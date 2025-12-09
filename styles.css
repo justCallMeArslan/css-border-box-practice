@@ -1,0 +1,35 @@
+
+.boxNumberOne{
+    background-color: aqua;
+    width: 600px;
+    height: 300px;
+    box-sizing: content-box;
+
+    padding: 50px;
+    border: 25px solid brown;
+    margin: 20px;
+}
+
+/* 
+context-box model adds space to the value of the content box which in that case 600x300.
+content-box is the default model in css and it should not be declared unless wanted.
+*/
+
+
+
+.boxNumberTwo{
+    background-color: blueviolet;
+    width: 600px;
+    height: 300px;
+    box-sizing: border-box;
+
+    padding: 50px;
+    border: 25px solid brown;
+    margin: 20px;
+}
+
+/*
+border-box model takes added space from content box and substract it. In current example
+content box shrinked from 600x300 into 500x200.
+
+*/
